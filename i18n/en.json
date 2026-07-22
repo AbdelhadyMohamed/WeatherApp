@@ -1,0 +1,12 @@
+{
+  "weather_app": "Weather App",
+  "enter_city_name": "Enter city name",
+  "search": "Search",
+  "search_hint": "Search for a city to see its current weather",
+  "humidity": "Humidity",
+  "wind": "Wind",
+  "cached_data": "Cached data",
+  "empty_city": "Please enter a city name",
+  "no_internet": "No internet connection. Please check your network and try again.",
+  "request_failed": "Something went wrong. Please try again."
+}
